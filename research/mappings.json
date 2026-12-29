@@ -15,7 +15,8 @@
       "comparator": "Pre-training test and repeat after scenario training",
       "assumption": "The recorded judgments reflect deliberate choices",
       "alternative": "Guessing, previous exposure or repeated testing",
-      "validity": "Direct label decisions only. No separate validation of unaided recall."
+      "validity": "Direct label decisions only. No separate validation of unaided recall.",
+      "role": "supplemental"
     }
   },
   "prompt-sharing-reaction": {
@@ -34,7 +35,8 @@
       "comparator": "No comparison with a prompt-free condition for this reaction",
       "assumption": "The reported comments refer to the additional choice",
       "alternative": "A perceived duty to warn may explain the objection",
-      "validity": "Reported judgment only. The authors describe irritation. No individual emotion measurement."
+      "validity": "Reported judgment only. The authors describe irritation. No individual emotion measurement.",
+      "role": "adjacent"
     }
   }
 }

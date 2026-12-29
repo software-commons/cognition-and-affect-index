@@ -71,9 +71,11 @@ class Report(unittest.TestCase):
         self.assertIn("unestablished", self.reader.run("transfer", id="warning", **args)["value"])
         for k in SCOPE:
             answer = self.reader.run("transfer", id="warning", **{**args, k: "different"})
-            self.assertEqual(answer["value"], "mismatch: " + k)
+            self.assertEqual("mismatch: " + k in answer["value"], k != "expertise")
+            self.assertIn("unresolved field unstratified: expertise", answer["value"])
         answer = self.reader.run("transfer", id="warning", **dict(args, window="one year", instrument="v2"))
-        self.assertEqual(answer["value"], "mismatch: instrument window")
+        for k in ("instrument", "window"):
+            self.assertIn("mismatch: " + k, answer["value"])
 
     def test_fail_closed(self):
         for state in ("conflicting", "withdrawn", "unknown", "insufficient", "inapplicable"):

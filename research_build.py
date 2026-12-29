@@ -6,9 +6,40 @@ from commons_engine import Engine, VERSION, digest, encode, parse
 from build import SCOPE, choose, equal
 
 ROOT = Path(__file__).resolve().parent
-EDITION = "0.1.0-research"
+EDITION = "0.2.0-research"
 CLAIM = "warning-label-pairs"
 POLICY = ["scope-policy"]
+
+
+def compare(key):
+    """Emit independent reasons so unavailable descriptors cannot erase other differences."""
+    def text(message):
+        return {"const": " | " + message + ": " + key}
+
+    result = choose(equal(key), {"const": ""}, text("mismatch"))
+    # Check both operands. Keep the two reasons when the request and source lack information.
+    markers = {
+        "missing": ["missing"],
+        "unavailable": ["unknown", "unavailable", "unspecified", "not reported", "n/a", "not available"],
+        "unstratified": ["not-stratified", "prior-use-unstratified", "unstratified", "not stratified"],
+    }
+    reasons = []
+    for side in ("input", "field"):
+        value = {"lower": [{side: key}]}
+        absent = {"any": []}
+        for reason, words in markers.items():
+            test = {"contains": [{"const": words}, value]}
+            if reason == "missing":
+                # These edition identifiers use ASCII letters or digits.
+                identifier = {"any": [{"contains": [value, {"const": c}]}
+                                      for c in "abcdefghijklmnopqrstuvwxyz0123456789"]}
+                test = {"any": [test, {"not": [identifier]}]}
+            elif reason == "unavailable":
+                test = {"any": [test, *[{"contains": [value, {"const": word}]} for word in words]]}
+            absent["any"].append(test)
+            reasons.append(choose(test, text("unresolved " + side + " " + reason), {"const": ""}))
+        result = choose(absent, {"const": ""}, result)
+    return {"concat": [result, *reasons]}
 
 
 def operations():
@@ -20,10 +51,7 @@ def operations():
     assessment = {"concat": [reason, {"const": " | assessed: "}, {"field": "definition"},
                              {"const": " | assumption: "}, {"field": "assumption"},
                              {"const": " | alternatives: "}, {"field": "alternative"}]}
-    differences = [choose(equal(k), {"const": ""}, {"const": " " + k}) for k in SCOPE]
-    transfer = choose({"all": [equal(k) for k in SCOPE]},
-                      {"const": "same descriptors only, generalization unestablished"},
-                      {"concat": [{"const": "mismatch:"}, *differences]})
+    transfer = {"concat": [{"const": "generalization unestablished"}, *[compare(k) for k in SCOPE]]}
     return {
         "retrieve": dict(kind="get", evidence=POLICY,
                          explanation="Read the sample definition, exact source and limitations together."),
@@ -48,7 +76,7 @@ def project(root=ROOT):
         return parse(paths[f"sces/records/{kind}/{key}--1.json"].read_bytes())
 
     mappings = parse((root / "research/mappings.json").read_bytes())
-    evidence = {"scope-policy": dict(status="policy", revision="1", locator="research_build.py#operations")}
+    evidence = {"scope-policy": dict(status="policy", revision=EDITION, locator="research_build.py#operations")}
     fields = {}
     records = []
     for key, mapping in sorted(mappings.items()):
@@ -74,6 +102,11 @@ def project(root=ROOT):
         values.update(mapping["fields"])
         fields.update({k: "strings" if isinstance(v, list) else "string" for k, v in values.items()})
         facts = {k: dict(value=v, evidence=[key]) for k, v in values.items()}
+        policy = "mapping-" + mapping["alias"]
+        evidence[policy] = dict(status="policy", revision=digest(encode(mapping)),
+                                locator="research/mappings.json#/" + key)
+        for name in mapping["fields"]:
+            facts[name]["evidence"] = [policy, key]
         records.append(dict(id=claim["subject"], label=mapping["label"], aliases=[mapping["alias"]],
                             facts=facts, evidence=[key], links=[]))
         evidence[key] = dict(status="provisional", revision=str(claim["revision"]),

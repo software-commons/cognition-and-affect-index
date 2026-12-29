@@ -1,0 +1,585 @@
+{
+  "C1/access/title/access": {
+    "n": 19,
+    "sample": [
+      "C1-W4405769400",
+      "C1-W168371702"
+    ]
+  },
+  "C1/access/title/ambiguous": {
+    "n": 19,
+    "sample": [
+      "C1-W2151761329",
+      "C1-W3204747384"
+    ]
+  },
+  "C1/access/title/other": {
+    "n": 50,
+    "sample": [
+      "C1-W4238293533"
+    ]
+  },
+  "C1/access/title-abstract/access": {
+    "n": 6,
+    "sample": [
+      "C1-25667723",
+      "C1-26226597"
+    ]
+  },
+  "C1/access/title-abstract/ambiguous": {
+    "n": 6,
+    "sample": [
+      "C1-33068323",
+      "C1-41161341"
+    ]
+  },
+  "C1/access/title-abstract/other": {
+    "n": 21,
+    "sample": [
+      "C1-12519578"
+    ]
+  },
+  "C1/base/title/ambiguous": {
+    "n": 48,
+    "sample": [
+      "C1-W4246833083",
+      "C1-W7229603302"
+    ]
+  },
+  "C1/base/title/other": {
+    "n": 46,
+    "sample": [
+      "C1-W809159"
+    ]
+  },
+  "C1/base/title-abstract/access": {
+    "n": 4,
+    "sample": [
+      "C1-28168631",
+      "C1-15962690"
+    ]
+  },
+  "C1/base/title-abstract/ambiguous": {
+    "n": 21,
+    "sample": [
+      "C1-31756365",
+      "C1-34003183"
+    ]
+  },
+  "C1/base/title-abstract/other": {
+    "n": 75,
+    "sample": [
+      "C1-22954836"
+    ]
+  },
+  "C1/contrary/title/ambiguous": {
+    "n": 19,
+    "sample": [
+      "C1-W4393496205",
+      "C1-W2473793064"
+    ]
+  },
+  "C1/contrary/title/other": {
+    "n": 55,
+    "sample": [
+      "C1-W2045980142"
+    ]
+  },
+  "C1/contrary/title-abstract/ambiguous": {
+    "n": 2,
+    "sample": [
+      "C1-35271175",
+      "C1-32933378"
+    ]
+  },
+  "C1/contrary/title-abstract/other": {
+    "n": 26,
+    "sample": [
+      "C1-16080058"
+    ]
+  },
+  "C2/access/title/access": {
+    "n": 76,
+    "sample": [
+      "C2-W2795561066",
+      "C2-W7131231467"
+    ]
+  },
+  "C2/access/title/ambiguous": {
+    "n": 29,
+    "sample": [
+      "C2-W1482758991",
+      "C2-W2171666917"
+    ]
+  },
+  "C2/access/title/other": {
+    "n": 26,
+    "sample": [
+      "C2-W7221599334"
+    ]
+  },
+  "C2/access/title-abstract/access": {
+    "n": 18,
+    "sample": [
+      "C2-31946132",
+      "C2-40678016"
+    ]
+  },
+  "C2/access/title-abstract/ambiguous": {
+    "n": 20,
+    "sample": [
+      "C2-43061830",
+      "C2-35009557"
+    ]
+  },
+  "C2/access/title-abstract/other": {
+    "n": 83,
+    "sample": [
+      "C2-21099010"
+    ]
+  },
+  "C2/base/title/ambiguous": {
+    "n": 88,
+    "sample": [
+      "C2-W3043224858",
+      "C2-W2484791146"
+    ]
+  },
+  "C2/base/title/other": {
+    "n": 46,
+    "sample": [
+      "C2-W4244805611"
+    ]
+  },
+  "C2/base/title-abstract/access": {
+    "n": 4,
+    "sample": [
+      "C2-18537508",
+      "C2-38986549"
+    ]
+  },
+  "C2/base/title-abstract/ambiguous": {
+    "n": 37,
+    "sample": [
+      "C2-38345424",
+      "C2-22824207"
+    ]
+  },
+  "C2/base/title-abstract/other": {
+    "n": 94,
+    "sample": [
+      "C2-32953514"
+    ]
+  },
+  "C2/contrary/title/access": {
+    "n": 2,
+    "sample": [
+      "C2-W4388688538",
+      "C2-W7148852527"
+    ]
+  },
+  "C2/contrary/title/ambiguous": {
+    "n": 51,
+    "sample": [
+      "C2-W7204145780",
+      "C2-W1550560012"
+    ]
+  },
+  "C2/contrary/title/other": {
+    "n": 78,
+    "sample": [
+      "C2-W1969168598"
+    ]
+  },
+  "C2/contrary/title-abstract/access": {
+    "n": 1,
+    "sample": [
+      "C2-10784082"
+    ]
+  },
+  "C2/contrary/title-abstract/ambiguous": {
+    "n": 16,
+    "sample": [
+      "C2-24314048",
+      "C2-28031368"
+    ]
+  },
+  "C2/contrary/title-abstract/other": {
+    "n": 87,
+    "sample": [
+      "C2-39604729"
+    ]
+  },
+  "C3/access/title/access": {
+    "n": 53,
+    "sample": [
+      "C3-W7160384012",
+      "C3-W3210024567"
+    ]
+  },
+  "C3/access/title/ambiguous": {
+    "n": 27,
+    "sample": [
+      "C3-W4409721514",
+      "C3-W2142080326"
+    ]
+  },
+  "C3/access/title/other": {
+    "n": 29,
+    "sample": [
+      "C3-W2170739226"
+    ]
+  },
+  "C3/access/title-abstract/access": {
+    "n": 12,
+    "sample": [
+      "C3-30907156",
+      "C3-40683275"
+    ]
+  },
+  "C3/access/title-abstract/ambiguous": {
+    "n": 16,
+    "sample": [
+      "C3-25206321",
+      "C3-19536622"
+    ]
+  },
+  "C3/access/title-abstract/other": {
+    "n": 75,
+    "sample": [
+      "C3-25336085"
+    ]
+  },
+  "C3/base/title/ambiguous": {
+    "n": 71,
+    "sample": [
+      "C3-W1480608820",
+      "C3-W4297828656"
+    ]
+  },
+  "C3/base/title/other": {
+    "n": 45,
+    "sample": [
+      "C3-W2913960762"
+    ]
+  },
+  "C3/base/title-abstract/access": {
+    "n": 2,
+    "sample": [
+      "C3-39263152",
+      "C3-33584814"
+    ]
+  },
+  "C3/base/title-abstract/ambiguous": {
+    "n": 33,
+    "sample": [
+      "C3-27497283",
+      "C3-40388454"
+    ]
+  },
+  "C3/base/title-abstract/other": {
+    "n": 74,
+    "sample": [
+      "C3-28436837"
+    ]
+  },
+  "C3/contrary/title/ambiguous": {
+    "n": 33,
+    "sample": [
+      "C3-W7240267683",
+      "C3-W7240265174"
+    ]
+  },
+  "C3/contrary/title/other": {
+    "n": 64,
+    "sample": [
+      "C3-W4282843002"
+    ]
+  },
+  "C3/contrary/title-abstract/access": {
+    "n": 1,
+    "sample": [
+      "C3-37790724"
+    ]
+  },
+  "C3/contrary/title-abstract/ambiguous": {
+    "n": 9,
+    "sample": [
+      "C3-40426675",
+      "C3-35126245"
+    ]
+  },
+  "C3/contrary/title-abstract/other": {
+    "n": 79,
+    "sample": [
+      "C3-18781200"
+    ]
+  },
+  "C4/access/title/access": {
+    "n": 42,
+    "sample": [
+      "C4-W41924664",
+      "C4-W4361182916"
+    ]
+  },
+  "C4/access/title/ambiguous": {
+    "n": 11,
+    "sample": [
+      "C4-W2745179735",
+      "C4-W4322708022"
+    ]
+  },
+  "C4/access/title/other": {
+    "n": 26,
+    "sample": [
+      "C4-W4414315380"
+    ]
+  },
+  "C4/access/title-abstract/access": {
+    "n": 14,
+    "sample": [
+      "C4-31796718",
+      "C4-32930007"
+    ]
+  },
+  "C4/access/title-abstract/ambiguous": {
+    "n": 15,
+    "sample": [
+      "C4-24835132",
+      "C4-40325757"
+    ]
+  },
+  "C4/access/title-abstract/other": {
+    "n": 44,
+    "sample": [
+      "C4-21163853"
+    ]
+  },
+  "C4/base/title/access": {
+    "n": 2,
+    "sample": [
+      "C4-W7163559253",
+      "C4-W2061027921"
+    ]
+  },
+  "C4/base/title/ambiguous": {
+    "n": 53,
+    "sample": [
+      "C4-W2137064765",
+      "C4-W3178640270"
+    ]
+  },
+  "C4/base/title/other": {
+    "n": 42,
+    "sample": [
+      "C4-W2107309834"
+    ]
+  },
+  "C4/base/title-abstract/ambiguous": {
+    "n": 22,
+    "sample": [
+      "C4-36450007",
+      "C4-31622405"
+    ]
+  },
+  "C4/base/title-abstract/other": {
+    "n": 56,
+    "sample": [
+      "C4-22700463"
+    ]
+  },
+  "C4/contrary/title/access": {
+    "n": 1,
+    "sample": [
+      "C4-W7251783277"
+    ]
+  },
+  "C4/contrary/title/ambiguous": {
+    "n": 24,
+    "sample": [
+      "C4-W2031209781",
+      "C4-W2394726161"
+    ]
+  },
+  "C4/contrary/title/other": {
+    "n": 53,
+    "sample": [
+      "C4-W4409319034"
+    ]
+  },
+  "C4/contrary/title-abstract/ambiguous": {
+    "n": 15,
+    "sample": [
+      "C4-33055069",
+      "C4-22481803"
+    ]
+  },
+  "C4/contrary/title-abstract/other": {
+    "n": 50,
+    "sample": [
+      "C4-37450483"
+    ]
+  },
+  "C5/access/title/access": {
+    "n": 26,
+    "sample": [
+      "C5-W2012356867",
+      "C5-W7120310363"
+    ]
+  },
+  "C5/access/title/ambiguous": {
+    "n": 36,
+    "sample": [
+      "C5-W4308741336",
+      "C5-W1976658878"
+    ]
+  },
+  "C5/access/title/other": {
+    "n": 17,
+    "sample": [
+      "C5-W7163988696"
+    ]
+  },
+  "C5/access/title-abstract/access": {
+    "n": 2,
+    "sample": [
+      "C5-28813952",
+      "C5-27135037"
+    ]
+  },
+  "C5/access/title-abstract/ambiguous": {
+    "n": 15,
+    "sample": [
+      "C5-24080080",
+      "C5-25721543"
+    ]
+  },
+  "C5/access/title-abstract/other": {
+    "n": 32,
+    "sample": [
+      "C5-37635382"
+    ]
+  },
+  "C5/base/title/access": {
+    "n": 1,
+    "sample": [
+      "C5-W2490889180"
+    ]
+  },
+  "C5/base/title/ambiguous": {
+    "n": 49,
+    "sample": [
+      "C5-W7133808607",
+      "C5-W4400114329"
+    ]
+  },
+  "C5/base/title/other": {
+    "n": 27,
+    "sample": [
+      "C5-W7161557622"
+    ]
+  },
+  "C5/base/title-abstract/ambiguous": {
+    "n": 37,
+    "sample": [
+      "C5-34315061",
+      "C5-27046109"
+    ]
+  },
+  "C5/base/title-abstract/other": {
+    "n": 63,
+    "sample": [
+      "C5-12083308"
+    ]
+  },
+  "C5/contrary/title/ambiguous": {
+    "n": 35,
+    "sample": [
+      "C5-W4413803119",
+      "C5-W7224949773"
+    ]
+  },
+  "C5/contrary/title/other": {
+    "n": 20,
+    "sample": [
+      "C5-W7220025060"
+    ]
+  },
+  "C5/contrary/title-abstract/access": {
+    "n": 1,
+    "sample": [
+      "C5-25753951"
+    ]
+  },
+  "C5/contrary/title-abstract/ambiguous": {
+    "n": 7,
+    "sample": [
+      "C5-24886978",
+      "C5-27833542"
+    ]
+  },
+  "C5/contrary/title-abstract/other": {
+    "n": 31,
+    "sample": [
+      "C5-29158240"
+    ]
+  },
+  "C6/access/title-abstract/access": {
+    "n": 12,
+    "sample": [
+      "C6-40394679",
+      "C6-40987621"
+    ]
+  },
+  "C6/access/title-abstract/ambiguous": {
+    "n": 27,
+    "sample": [
+      "C6-37887490",
+      "C6-29621392"
+    ]
+  },
+  "C6/access/title-abstract/other": {
+    "n": 62,
+    "sample": [
+      "C6-33496785"
+    ]
+  },
+  "C6/base/title/other": {
+    "n": 1,
+    "sample": [
+      "C6-38919796"
+    ]
+  },
+  "C6/base/title-abstract/ambiguous": {
+    "n": 37,
+    "sample": [
+      "C6-38515974",
+      "C6-32998252"
+    ]
+  },
+  "C6/base/title-abstract/other": {
+    "n": 99,
+    "sample": [
+      "C6-31088645"
+    ]
+  },
+  "C6/contrary/title-abstract/access": {
+    "n": 1,
+    "sample": [
+      "C6-35619775"
+    ]
+  },
+  "C6/contrary/title-abstract/ambiguous": {
+    "n": 11,
+    "sample": [
+      "C6-36468878",
+      "C6-28511243"
+    ]
+  },
+  "C6/contrary/title-abstract/other": {
+    "n": 60,
+    "sample": [
+      "C6-32132834"
+    ]
+  }
+}
