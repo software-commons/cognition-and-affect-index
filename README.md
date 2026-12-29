@@ -2,7 +2,7 @@
 
 Evidence-backed, versioned index of human cognitive and affective processes, attention, memory, learning, reasoning, and emotional responses.
 
-**Development checkpoint.** Two independently checked study reports are available in [research](research/README.md). The separate fixtures directory holds 11 invented examples. No release is qualified. See [scope](SCOPE.md), [governance](GOVERNANCE.md), [measurement dependencies](MEASUREMENT.md) and [handoff](HANDOFF.md).
+**Independent work complete — awaiting Measurement Index.** All six frozen investigations have an [independent closure review](research/closure-review.md). Eight [access-limited records](research/access-needed.csv) remain scientifically unresolved. Two independently checked study reports are available in [research](research/README.md). The separate fixtures directory holds 11 invented examples. No release is qualified. See [scope](SCOPE.md), [governance](GOVERNANCE.md), [measurement dependencies](MEASUREMENT.md) and [handoff](HANDOFF.md).
 
 ## Offline use
 

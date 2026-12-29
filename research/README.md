@@ -2,6 +2,14 @@
 
 The [frozen questions](../SCOPE.md) and cutoff precede extraction. This working register supersedes the initial zero counts. No result is a release. Discovery records are leads. Only the specific SCES revisions below carry research decisions.
 
+## Development closure
+
+The [independent closure review](closure-review.md) evaluates all six rows against CAI-01. The authorized stopping decision applies to development only. All planned searches, challenges and reasonable lawful retrieval attempts are accounted for. The frozen scope, scientific inclusion rules and evidence requirements continue to apply. C3 and C5 remain inconclusive within the bounded screen. C1, C2, C4 and C6 also have unresolved access limitations. No row establishes absence of an effect. No new finding is supported, disputed or refuted through closure.
+
+Consistent with the [Perception Index handoff](https://github.com/software-commons/perception-index/blob/65657693d807b80d417facb91e467bf3246970f9/HANDOFF.md), the [access register](access-needed.csv) records future retrieval needs separately. Join its key to [decisions](decisions.json) for the precise uncertainty and to the area and first identifier in [candidates](candidates.jsonl) for edition, grouped identifiers and screening fingerprint. The history column links each lead to its independent inspection record below. All eight dispositions remain unresolved. None contributes support, negative evidence or corroboration. The two title-only warning leads remain distinct under the [lineage restrictions](lineages.json).
+
+The [KAIST catalog check](kaist-access.md) supplements the two title-only warning records without resolving their methods. In a future authorized review, reconsider a lead on its listed trigger, newly available lawful access, corrected metadata, withdrawal, a new procedure or material contrary evidence. Preserve the original edition and retrieval history. Inspect rights, methods, population, accessibility, comparator and timing before reassessing eligibility. Record genuine receipts and obtain fresh independent assessment of affected records and dependent operations before changing a disposition. Do not replace a missing method with a related edition.
+
 ## Search and screening
 
 All 210 searches are complete. The [original register](https://github.com/software-commons/cognition-and-affect-index/tree/9c6ede586fecc4ae3499d78ed67b70b54cf32a7e/research) preserves the 186 successful responses, 24 pending slots, 3,071 positions and 2,919 candidates. The saved C5 workload failure was HTTP 429, including a retry before this follow-up. No failed query contributed a position. The retained cache replayed all log fields, rank lists, counts and original triage records before resumption. The raw response hashes are historical capture identities. Parsed cache objects cannot reproduce the original network bytes.
