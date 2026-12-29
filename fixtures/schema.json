@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:cognition:scenario:0.1.0-draft",
+  "type": "object",
+  "minProperties": 1,
+  "propertyNames": {
+    "pattern": "^[a-z][a-z0-9-]*$"
+  },
+  "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "population",
+      "expertise",
+      "setting",
+      "language",
+      "window",
+      "assumption",
+      "state",
+      "links",
+      "area",
+      "label",
+      "definition",
+      "task",
+      "meaning",
+      "comparator",
+      "method",
+      "response",
+      "instrument",
+      "indicator",
+      "interpretation",
+      "alternative",
+      "prior",
+      "validity",
+      "limitation"
+    ],
+    "properties": {
+      "population": {
+        "type": "string",
+        "minLength": 1
+      },
+      "expertise": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "setting": {
+        "type": "string",
+        "minLength": 1
+      },
+      "language": {
+        "type": "string",
+        "minLength": 1
+      },
+      "window": {
+        "type": "string",
+        "minLength": 1
+      },
+      "assumption": {
+        "type": "string",
+        "minLength": 1
+      },
+      "state": {
+        "enum": [
+          "provisional",
+          "conflicting",
+          "insufficient",
+          "inapplicable",
+          "unknown",
+          "withdrawn"
+        ]
+      },
+      "links": {
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "type": "string"
+        }
+      },
+      "area": {
+        "enum": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6"
+        ]
+      },
+      "label": {
+        "type": "string",
+        "minLength": 1
+      },
+      "definition": {
+        "type": "string",
+        "minLength": 1
+      },
+      "task": {
+        "type": "string",
+        "minLength": 1
+      },
+      "meaning": {
+        "type": "string",
+        "minLength": 1
+      },
+      "comparator": {
+        "type": "string",
+        "minLength": 1
+      },
+      "method": {
+        "type": "string",
+        "minLength": 1
+      },
+      "response": {
+        "type": "string",
+        "minLength": 1
+      },
+      "instrument": {
+        "type": "string",
+        "minLength": 1
+      },
+      "indicator": {
+        "type": "string",
+        "minLength": 1
+      },
+      "interpretation": {
+        "type": "string",
+        "minLength": 1
+      },
+      "alternative": {
+        "type": "string",
+        "minLength": 1
+      },
+      "prior": {
+        "type": "string",
+        "minLength": 1
+      },
+      "validity": {
+        "type": "string",
+        "minLength": 1
+      },
+      "limitation": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

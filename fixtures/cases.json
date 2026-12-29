@@ -1,0 +1,271 @@
+[
+  {
+    "operation": "retrieve",
+    "case": "positive",
+    "inputs": {
+      "id": "warning"
+    },
+    "expect": {
+      "status": "unqualified",
+      "sha256": "de8c69db2874dfd3d80b0765ae940fce6be05e098950a589fad94fde660bd612"
+    }
+  },
+  {
+    "operation": "retrieve",
+    "case": "negative",
+    "inputs": {
+      "id": "latency"
+    },
+    "expect": {
+      "status": "unqualified",
+      "sha256": "09614b1c343547cf19db18cc85125b8f32f2636f2f341fa3cb4e7ae17b8781b5"
+    }
+  },
+  {
+    "operation": "retrieve",
+    "case": "boundary",
+    "inputs": {
+      "id": "judgment"
+    },
+    "expect": {
+      "status": "unresolved",
+      "sha256": "b9e7a21b0b26ed515bdcde59869a3781bfc17b32432b6e39bc1131c1bde76108"
+    }
+  },
+  {
+    "operation": "retrieve",
+    "case": "conflict",
+    "inputs": {
+      "id": "onboarding"
+    },
+    "expect": {
+      "status": "conflicting",
+      "sha256": "83f750bab13b2c83cfe67dc9c2c183202f05323ec01d46e89c7e199cf3d78912"
+    }
+  },
+  {
+    "operation": "assess",
+    "case": "positive",
+    "inputs": {
+      "id": "warning",
+      "target": "sample",
+      "method": "prompted choice",
+      "response": "meaning selection",
+      "interpretation": "selected intended meaning"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "synthetic match | assessed: prompted choice / 8 of 10 eligible responses selected permanent deletion | assumption: Participants understood the prompt and could access all alternatives. | alternative: Guessing or prior familiarity could explain selection."
+    }
+  },
+  {
+    "operation": "assess",
+    "case": "negative",
+    "inputs": {
+      "id": "latency",
+      "target": "sample",
+      "method": "activation log",
+      "response": "click time",
+      "interpretation": "selected intended meaning"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "unsupported inference: method, response or interpretation differs | assessed: activation log / 420 ms from display to click | assumption: Participants understood the prompt and could access all alternatives. | alternative: Timing alone cannot distinguish guessing, reading and motor preparation."
+    }
+  },
+  {
+    "operation": "assess",
+    "case": "boundary",
+    "inputs": {
+      "id": "warning",
+      "target": "person",
+      "method": "prompted choice",
+      "response": "meaning selection",
+      "interpretation": "felt anxious"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "abstain: only sample descriptions allowed | assessed: prompted choice / 8 of 10 eligible responses selected permanent deletion | assumption: Participants understood the prompt and could access all alternatives. | alternative: Guessing or prior familiarity could explain selection."
+    }
+  },
+  {
+    "operation": "assess",
+    "case": "conflict",
+    "inputs": {
+      "id": "onboarding",
+      "target": "sample",
+      "method": "paired report and task",
+      "response": "report plus performance",
+      "interpretation": "low difficulty"
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  },
+  {
+    "operation": "assess",
+    "case": "positive",
+    "inputs": {
+      "id": "shortcut",
+      "target": "sample",
+      "method": "free recall",
+      "response": "spoken answer",
+      "interpretation": "recalled binding"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "synthetic match | assessed: free recall / 6 of 10 named the trained binding | assumption: Participants understood the prompt and could access all alternatives. | alternative: External reminders may cue answers."
+    }
+  },
+  {
+    "operation": "assess",
+    "case": "positive",
+    "inputs": {
+      "id": "frustration",
+      "target": "sample",
+      "method": "self-report",
+      "response": "ordered label",
+      "interpretation": "reported high frustration"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "synthetic match | assessed: self-report / high on low < medium < high | assumption: Participants understood the prompt and could access all alternatives. | alternative: Demand effects may shape the report."
+    }
+  },
+  {
+    "operation": "assess",
+    "case": "negative",
+    "inputs": {
+      "id": "intention",
+      "target": "sample",
+      "method": "self-report",
+      "response": "verbal plan",
+      "interpretation": "adopted"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "unsupported inference: method, response or interpretation differs | assessed: self-report / said yes | assumption: Participants understood the prompt and could access all alternatives. | alternative: Agreement may reflect social pressure."
+    }
+  },
+  {
+    "operation": "assess",
+    "case": "negative",
+    "inputs": {
+      "id": "spacing",
+      "target": "sample",
+      "method": "self-report",
+      "response": "ordered label",
+      "interpretation": "equal intervals"
+    },
+    "expect": {
+      "status": "unresolved",
+      "value": null
+    }
+  },
+  {
+    "operation": "assess",
+    "case": "negative",
+    "inputs": {
+      "id": "anxiety",
+      "target": "sample",
+      "method": "activation log",
+      "response": "click time",
+      "interpretation": "felt anxious"
+    },
+    "expect": {
+      "status": "unresolved",
+      "value": null
+    }
+  },
+  {
+    "operation": "transfer",
+    "case": "positive",
+    "inputs": {
+      "id": "warning",
+      "population": "adult volunteers",
+      "task": "choose warning meaning",
+      "expertise": "novice",
+      "setting": "touchscreen lab",
+      "instrument": "warning-v1",
+      "language": "en",
+      "window": "immediate"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "same scope only"
+    }
+  },
+  {
+    "operation": "transfer",
+    "case": "negative",
+    "inputs": {
+      "id": "practice",
+      "population": "adult volunteers",
+      "task": "sort new icon",
+      "expertise": "novice",
+      "setting": "touchscreen lab",
+      "instrument": "sort-v1",
+      "language": "en",
+      "window": "90 days"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "mismatch: window"
+    }
+  },
+  {
+    "operation": "transfer",
+    "case": "boundary",
+    "inputs": {
+      "id": "warning",
+      "population": "adult volunteers",
+      "task": "choose warning meaning",
+      "expertise": "novice",
+      "setting": "touchscreen lab",
+      "instrument": "warning-v2",
+      "language": "en",
+      "window": "immediate"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "mismatch: instrument"
+    }
+  },
+  {
+    "operation": "transfer",
+    "case": "conflict",
+    "inputs": {
+      "id": "onboarding",
+      "population": "adult volunteers",
+      "task": "complete setup",
+      "expertise": "novice",
+      "setting": "touchscreen lab",
+      "instrument": "setup-v1",
+      "language": "en",
+      "window": "immediate"
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  },
+  {
+    "operation": "transfer",
+    "case": "boundary",
+    "inputs": {
+      "id": "judgment",
+      "population": "adult volunteers",
+      "task": "select refund option",
+      "expertise": "novice",
+      "setting": "touchscreen lab",
+      "instrument": "choice-v1",
+      "language": "en",
+      "window": "immediate"
+    },
+    "expect": {
+      "status": "unresolved",
+      "value": null
+    }
+  }
+]
