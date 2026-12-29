@@ -1,8 +1,14 @@
 # Cognition and Affect · development handoff · 2026-12-29
 
+**Independent work complete — awaiting Measurement Index.**
+
+All six frozen areas passed [independent development review](research/closure-review.md). No independently actionable development gap remains within the authorized scope. The [eight access limitations](research/access-needed.csv) retain their scientific uncertainty, retrieval history and reconsideration triggers. They do not support conclusions about the missing evidence. The [reviewed baseline](https://github.com/software-commons/cognition-and-affect-index/tree/b1345c3ba7874297797ee1db9f4d8d5f06992e6e) preserves the original research and operations. Development closure changes neither projection nor any source, claim, ranking, disposition or control.
+
+All [M1–M9](MEASUREMENT.md) remain deferred. No polling or automatic restart. In a separately authorized Measurement phase, first run `python -B -m unittest test_index.Draft.test_measurement_boundary`. Verify independent qualification and withdrawal status, pin the immutable release and digest, then recheck mappings and the nine probes before acceptance. No scoring, qualification, tagging or publication here.
+
 Protected [adoption PR 1](https://github.com/software-commons/cognition-and-affect-index/pull/1) integrated at c2e8eb7e0ab8f8b5c528c093975abbd842eac060. The tree matched the independently reviewed b65ce547c11526bb3ee411e45a415e8e0c371d52. GitHub Actions push runs 52434441572 and 52434441155 passed. Ruleset 30757578 requires PRs, resolved threads and both checks against the current base, with no bypass. Shared protection of the original evidence tag under 30757536 resolved the adoption issue. See GOVERNANCE.md.
 
-Snapshot SHA-256 of SHA256SUMS is `30e3a6e0bba03425f177c54539d56e649a7c06722f823670e320bffb7528c2ff`. It covers implementation, registry, projections, logs and decisions excluding this handoff and the manifest itself. Preserve LF and exact binary bytes. The original pre-adoption handoff remains at the adoption commit.
+Snapshot SHA-256 of SHA256SUMS is `5245f22e07fa3c2ce127d8b36c8bf1107326ee40cbbe581b99927fc71ef64503`. It covers implementation, registry, projections, logs and decisions excluding this handoff and the manifest itself. Preserve LF and exact binary bytes. The original pre-adoption handoff remains at the adoption commit.
 
 | Artifact | SHA-256 |
 | --- | --- |
@@ -19,7 +25,7 @@ All 210 planned requests completed, up from 186. Positions increased from 3,071 
 
 Follow-up activity on 29 December 2026 started by 20:01 UTC. The resumed collector succeeded on its first run with normal 1.5-second pacing. No capacity wait or scheduled retry. The previous handoff records the original quota failure. No automatic restart.
 
-## Next authorized research step
+## Conditional evidence review
 
 From the repository, with the pinned Python and original private work/cache, run the following read-only comparison before seeking new methods.
 
@@ -27,7 +33,7 @@ From the repository, with the pinned Python and original private work/cache, run
 python -B tools/inventory.py PRIVATE_CACHE --check
 ```
 
-Reopen the eight unresolved items in [decisions.json](research/decisions.json) using lawful exact-edition access. Recheck the three abstract-only exclusions if new procedures become available. Reconcile changed inputs separately and independently review affected scope and provenance. Preserve restricted text outside Git. Keep M1–M9 deferred even if the dependency finishes. No qualification, integration with Measurement, publication or tagging.
+Only when the relevant trigger occurs in a future authorized review, revisit affected items in [decisions.json](research/decisions.json) using lawful exact-edition access. Recheck the three abstract-only exclusions if new procedures become available. Reconcile changed inputs separately and independently review affected scope and provenance. Preserve restricted text outside Git. Keep M1–M9 deferred even if the dependency finishes. No qualification, integration with Measurement, publication or tagging.
 
 ## Reproduction
 
@@ -35,9 +41,9 @@ Use the [offline guide](README.md) and CPython 3.12.16 with attrs 26.1.0, jsonsc
 
 ```powershell
 python -I -B ../sces/tools/sces/validate.py --policy-only
-python -I -B ../sces/tools/sces/validate.py --repo "$PWD" --repository software-commons/cognition-and-affect-index --base 9c6ede586fecc4ae3499d78ed67b70b54cf32a7e
+python -I -B ../sces/tools/sces/validate.py --repo "$PWD" --repository software-commons/cognition-and-affect-index --base b1345c3ba7874297797ee1db9f4d8d5f06992e6e
 python -I -B -m unittest discover -s . -v
 python -I -B ../standard/tools/qualification/knowledge.py fixtures fixtures/cases.json --fixture
 ```
 
-Local checks passed with a valid registry, no active publication, 27 domain tests and 18 shared conformance cases. Both projections rebuilt identically. All eleven README requests ran through the pinned reader. Shared checks on unchanged dependency revisions passed 32 SCES, 10 qualification, five knowledge and 18 engine tests with unittest discovery, plus the four-case reference example.
+Local checks passed with a valid registry, no active publication, 29 domain tests and 18 shared conformance cases. Both projections rebuilt identically. Both discovery calls and all eleven README operation requests ran through the pinned reader. Shared checks on unchanged dependency revisions passed 32 SCES, 10 qualification, five knowledge and 18 engine tests with unittest discovery, plus the four-case reference example.
