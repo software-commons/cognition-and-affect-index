@@ -1,0 +1,4 @@
+attrs==26.1.0 --hash=sha256:c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309
+jsonschema==4.10.3 --hash=sha256:443442f9ac2fdfde7bc99079f0ba08e5d167fc67749e9fc706a393bc8857ca48
+pyrsistent==0.20.0 --hash=sha256:4021a7f963d88ccd15b523787d18ed5e5269ce57aa4037146a2377ff607ae87d
+software_commons_engine==1.1.1 --hash=sha256:f4002eb944e1aea346027a8c85a0a3a2dfbf8bf2325229259da65c56ad1cee47
