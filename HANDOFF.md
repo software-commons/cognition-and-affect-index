@@ -2,22 +2,32 @@
 
 Protected [adoption PR 1](https://github.com/software-commons/cognition-and-affect-index/pull/1) integrated at c2e8eb7e0ab8f8b5c528c093975abbd842eac060. The tree matched the independently reviewed b65ce547c11526bb3ee411e45a415e8e0c371d52. GitHub Actions push runs 52434441572 and 52434441155 passed. Ruleset 30757578 requires PRs, resolved threads and both checks against the current base, with no bypass. Shared protection of the original evidence tag under 30757536 resolved the adoption issue. See GOVERNANCE.md.
 
-Snapshot SHA-256 of SHA256SUMS is `b8eaf0fc3075e72efd3569b633ce6923cad43115fb8d1b4ee0eb04ea84e2512d`. It covers implementation, registry, projections, logs and decisions excluding this handoff and the manifest itself. Preserve LF and exact binary bytes. The original pre-adoption handoff remains at the adoption commit.
+Snapshot SHA-256 of SHA256SUMS is `30e3a6e0bba03425f177c54539d56e649a7c06722f823670e320bffb7528c2ff`. It covers implementation, registry, projections, logs and decisions excluding this handoff and the manifest itself. Preserve LF and exact binary bytes. The original pre-adoption handoff remains at the adoption commit.
 
 | Artifact | SHA-256 |
 | --- | --- |
-| research/knowledge.json | `425fec7861ba353620e718dd28194a43bb801fcaa20b8fe0358d78e9d8ebd77c` |
+| research/knowledge.json | `a2075270c56a6a4bb406ed79af49275a9339b156613ed1ffa7fbce8eed92b824` |
 | fixtures/knowledge.json | `634d8649979c4009d1039c181d90b6c7de789d78064aae9eb4f855804ce7a6d8` |
 
-Two reports have two separate executions each with direct source receipts and targeted challenges. They support only the paired response description and the qualitative prompt report in [the register](research/README.md). Three research operations and corresponding synthetic cases run offline. See [independent operation review](research/operation-review.md) for exact coverage. No active selection, approved receipt, scoring or publication.
+Two reports have two separate executions each with direct source receipts and targeted challenges. They support only the paired response description and the qualitative prompt report in [the register](research/README.md). Three research operations and corresponding synthetic cases run offline. See [historical operation review](research/operation-review.md) for exact coverage. No active selection, approved receipt, scoring or publication.
 
-The 186 completed searches yielded 3,071 ranked positions and 2,919 within-area identities. Of those, 2,911 were excluded for the exact frozen questions and eight remain uncertain. The supplemental warning study is outside those counts. PMID 33724198 is excluded for urgent interruption and retained for a distinct permission reaction.
+## Follow-up checkpoint
 
-## Outstanding work
+The [9c6ede5 archive](https://github.com/software-commons/cognition-and-affect-index/tree/9c6ede586fecc4ae3499d78ed67b70b54cf32a7e) retains the first projection, original review, ledgers and handoff. The [frozen oracle](research/oracle.md), [source inspection](research/source-check.md) and [technical replay](research/replay.md) apply to 0.2.0-research. The 42 single-field failures now return field-specific unresolved reasons. An additional whitespace failure in the first revision led to a second revision and fresh replay. Read all reasons and the unqualified status. No claim revision changed.
 
-1. Resume the 24 outstanding OpenAlex requests when free capacity returns. HTTP 429 blocked the first workload request. Use `python -B tools/discover.py PRIVATE_CACHE --db openalex` with the retained work/cache from the task workspace. Recheck new matches, run tools/pubmed.py and tools/inventory.py against that cache and independently review C5 and C6. Keep changed rankings separate.
-2. Recheck the open procedures against the exact editions in research/decisions.json. Preserve remaining access failures and reassess affected conclusions. No conclusion is authorized from incomplete research.
-3. Keep M1–M9 deferred. Follow [the dependency checklist](MEASUREMENT.md) only in a future authorized phase. Do not promote, integrate a measurement edition or tag the draft.
+All 210 planned requests completed, up from 186. Positions increased from 3,071 to 3,551 and candidates from 2,919 to 3,368. Screening exclusions increased from 2,911 to 3,360. Four original leads remain open and four new ones require evidence. See [review and retrieval limits](research/README.md). C3 and C5 are inconclusive within the screen. The remainder have outstanding method checks. No scientific absence claim follows.
+
+Follow-up activity on 29 December 2026 started by 20:01 UTC. The resumed collector succeeded on its first run with normal 1.5-second pacing. No capacity wait or scheduled retry. The previous handoff records the original quota failure. No automatic restart.
+
+## Next authorized research step
+
+From the repository, with the pinned Python and original private work/cache, run the following read-only comparison before seeking new methods.
+
+```powershell
+python -B tools/inventory.py PRIVATE_CACHE --check
+```
+
+Reopen the eight unresolved items in [decisions.json](research/decisions.json) using lawful exact-edition access. Recheck the three abstract-only exclusions if new procedures become available. Reconcile changed inputs separately and independently review affected scope and provenance. Preserve restricted text outside Git. Keep M1–M9 deferred even if the dependency finishes. No qualification, integration with Measurement, publication or tagging.
 
 ## Reproduction
 
@@ -25,9 +35,9 @@ Use the [offline guide](README.md) and CPython 3.12.16 with attrs 26.1.0, jsonsc
 
 ```powershell
 python -I -B ../sces/tools/sces/validate.py --policy-only
-python -I -B ../sces/tools/sces/validate.py --repo "$PWD" --repository software-commons/cognition-and-affect-index --base c2e8eb7e0ab8f8b5c528c093975abbd842eac060
+python -I -B ../sces/tools/sces/validate.py --repo "$PWD" --repository software-commons/cognition-and-affect-index --base 9c6ede586fecc4ae3499d78ed67b70b54cf32a7e
 python -I -B -m unittest discover -s . -v
 python -I -B ../standard/tools/qualification/knowledge.py fixtures fixtures/cases.json --fixture
 ```
 
-Local checks passed with a valid registry, no active publication, 22 domain tests and 18 shared conformance cases. Both projections rebuilt identically. All eleven README requests ran through the pinned reader. Shared checks on unchanged dependency revisions passed 32 SCES, 10 qualification, five knowledge and 18 engine tests with unittest discovery, plus the four-case reference example.
+Local checks passed with a valid registry, no active publication, 27 domain tests and 18 shared conformance cases. Both projections rebuilt identically. All eleven README requests ran through the pinned reader. Shared checks on unchanged dependency revisions passed 32 SCES, 10 qualification, five knowledge and 18 engine tests with unittest discovery, plus the four-case reference example.
