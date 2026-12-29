@@ -1,6 +1,6 @@
 # First edition register · CAI-01
 
-Frozen before extraction on 2026-12-28. All six rows are **unfinished, unsearched** pending protected adoption. Each starts with zero screened, included, excluded, challenged and reviewed sources. There are zero supported, disputed or insufficient scientific findings. Fixture states are separate. Amend only for a documented gap affecting a required conclusion and retain prior versions.
+Frozen before extraction on 2026-12-28. At freeze all six rows were unsearched pending protected adoption. See [live register](research/README.md) for subsequent results. Each started with zero screened, included, excluded, challenged and reviewed sources. There were zero supported, disputed or insufficient scientific findings. Fixture states are separate. Amend only for a documented gap affecting a required conclusion and retain prior versions.
 
 ## Common protocol for every row
 
@@ -25,7 +25,7 @@ Cognition and Affect owns interpretations, construct definitions and intended ac
 
 ## Operation review briefs · 0.1.0-draft
 
-CAI-01 uses the schema, policy and interpreter pins in HANDOFF.md. All branches are synthetic policy and have no eligible SCES claim, approval, independent execution or scientific rights clearance. All three are exercised locally and unfinished for scientific use. Exact typed requests and expected statuses live in fixtures/cases.json. Retrieval digests are regression snapshots, not independent judgments. Recheck all mappings and adverse cases after changes to records, rights, policy, rules or reader.
+These initial fixture briefs use the schema, policy and interpreter pins in HANDOFF.md. All fixture branches are synthetic policy and have no eligible SCES claim, approval, independent execution or scientific rights clearance. All three are exercised locally and unfinished for scientific use. Exact typed requests and expected statuses live in fixtures/cases.json. Retrieval digests are regression snapshots, not independent judgments. Recheck all mappings and adverse cases after changes to records, rights, policy, rules or reader.
 
 | Operation | Question and decision | Controls and remaining review |
 | --- | --- | --- |

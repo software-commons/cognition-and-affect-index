@@ -1,0 +1,122 @@
+{
+  "C1-40581989": [
+    "excluded",
+    "Scoping review of documentation burden, no specific return-to-form after telephone call comparison identified in abstract."
+  ],
+  "C1-W129133421": [
+    "unresolved",
+    "Interrupted interaction study. Exact form and interruption task not verified."
+  ],
+  "C1-W2093707267": [
+    "excluded",
+    "Telephone interference and personnel data entry but mouse or keyboard conditions, not touchscreen or screen reader. Storch report PDF pp. 3, 5 and 10."
+  ],
+  "C1-W2117864120": [
+    "unresolved",
+    "IEEE landing response empty. Confirm input modality, call type and prior state from the exact methods."
+  ],
+  "C1-W2137750620": [
+    "excluded",
+    "web history recovery rather than a form step"
+  ],
+  "C1-W2347061548": [
+    "unresolved",
+    "Competing calls during manual work. The accessible abstract omits form modality and return measures. ACM full text unavailable (403)."
+  ],
+  "C1-W2608003793": [
+    "excluded",
+    "tablet 3D model aid rather than suspended form after a call"
+  ],
+  "C1-W3179401154": [
+    "excluded",
+    "driving and meetings rather than a touch or screen-reader form"
+  ],
+  "C2-30614734": [
+    "excluded",
+    "eye-tracked communication design without the requested warning or shortcut result"
+  ],
+  "C2-30666649": [
+    "excluded",
+    "driving screen assessment without the specified elicitation"
+  ],
+  "C2-W2064583043": [
+    "unresolved",
+    "IEEE landing response empty. Check trained shortcut probe with blind users."
+  ],
+  "C2-W2105421183": [
+    "unresolved",
+    "Exact chapter unavailable (503). Do not substitute a similarly titled article."
+  ],
+  "C2-W2901935952": [
+    "unresolved",
+    "Gesture elicitation lead. Could not rule out a secondary delayed probe in the exact paper."
+  ],
+  "C2-W4312246235": [
+    "excluded",
+    "passage comprehension is not task-specific evidence of warning interpretation or shortcut recall"
+  ],
+  "C3-W3156929310": [
+    "excluded",
+    "system identification of errors rather than users judging action reversibility"
+  ],
+  "C3-W4409746660": [
+    "excluded",
+    "information quality nudges lack the reversible versus final action comparator"
+  ],
+  "C3-W7169662140": [
+    "excluded",
+    "COMPASS accepted short papers abstract describes designer survey and focus group rather than end-user reversibility judgments."
+  ],
+  "C3-W7225630048": [
+    "excluded",
+    "machine error recognition does not establish a person's judgment"
+  ],
+  "C4-32383519": [
+    "excluded",
+    "rodent population"
+  ],
+  "C4-W2137064765": [
+    "excluded",
+    "target acquisition during walking concerns movement"
+  ],
+  "C4-W2975455921": [
+    "excluded",
+    "Tapping and movement retention instead of transfer of a conceptual sorting rule. See publication abstract DOI 10.1016/j.bbr.2019.112265."
+  ],
+  "C4-W3197932964": [
+    "unresolved",
+    "Publisher access 403. Check for eligible switch access sorting methods before deciding."
+  ],
+  "C4-W4310936910": [
+    "unresolved",
+    "Repository access 403. The later related map study cannot establish this version’s transfer task."
+  ],
+  "C5-24886978": [
+    "excluded",
+    "auditory spelling paradigm lacks touch or dictation setup comparison"
+  ],
+  "C5-31726745": [
+    "excluded",
+    "exoskeleton control conditions lack setup duration contrast"
+  ],
+  "C6-33724198": [
+    "excluded",
+    "Adjacent permission judgment retained separately. Urgency and competing interruptions were not established."
+  ],
+  "C6-36594906": [
+    "excluded",
+    "prototype with prospective user evaluation"
+  ],
+  "C6-38027966": [
+    "excluded",
+    "acceptance model without reaction to an interruption or urgent prompt"
+  ],
+  "C6-38515974": [
+    "excluded",
+    "acceptance measures lack the target interruption contrast"
+  ],
+  "C6-39081607": [
+    "excluded",
+    "model performance cannot establish the user's experienced frustration"
+  ]
+}

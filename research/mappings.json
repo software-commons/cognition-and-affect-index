@@ -1,0 +1,40 @@
+{
+  "warning-label-pairs": {
+    "id": "warning-meaning-recognition",
+    "label": "Warning meaning recognition",
+    "alias": "warning",
+    "edge": "warning-pairs-report",
+    "event": "warning-pairs-status",
+    "fields": {
+      "area": "C2",
+      "definition": "Accept the intended symbol label and reject its distractor on separate trials.",
+      "meaning": "A proposed meaning of a warning symbol",
+      "response": "paired yes/no judgments",
+      "interpretation": "selected intended meaning and rejected distractor",
+      "prior": "Prior familiarity not held constant by this projection",
+      "comparator": "Pre-training test and repeat after scenario training",
+      "assumption": "The recorded judgments reflect deliberate choices",
+      "alternative": "Guessing, previous exposure or repeated testing",
+      "validity": "Direct label decisions only. No separate validation of unaided recall."
+    }
+  },
+  "prompt-sharing-reaction": {
+    "id": "key-sharing-permission-reaction",
+    "label": "Reported permission prompt reaction",
+    "alias": "permission",
+    "edge": "prompt-sharing-report",
+    "event": "prompt-sharing-status",
+    "fields": {
+      "area": "C6",
+      "definition": "An expressed evaluation of the extra permission request in the sharing scenario.",
+      "meaning": "Another choice about permission to share after initiating the action",
+      "response": "qualitative comments",
+      "interpretation": "some adults considered the prompt unnecessary",
+      "prior": "No prior-use strata for this response",
+      "comparator": "No comparison with a prompt-free condition for this reaction",
+      "assumption": "The reported comments refer to the additional choice",
+      "alternative": "A perceived duty to warn may explain the objection",
+      "validity": "Reported judgment only. The authors describe irritation. No individual emotion measurement."
+    }
+  }
+}

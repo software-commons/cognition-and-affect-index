@@ -1,26 +1,33 @@
-# Historical pre-adoption checkpoint Ã‚Â· 2026-12-28
+# Cognition and Affect · development handoff · 2026-12-29
 
-See GOVERNANCE.md for superseding controls. This record and the original offline archive describe the pre-adoption snapshot only.
+Protected [adoption PR 1](https://github.com/software-commons/cognition-and-affect-index/pull/1) integrated at c2e8eb7e0ab8f8b5c528c093975abbd842eac060. The tree matched the independently reviewed b65ce547c11526bb3ee411e45a415e8e0c371d52. GitHub Actions push runs 52434441572 and 52434441155 passed. Ruleset 30757578 requires PRs, resolved threads and both checks against the current base, with no bypass. Shared protection of the original evidence tag under 30757536 resolved the adoption issue. See GOVERNANCE.md.
 
-Base software-commons/cognition-and-affect-index main 167e70f31be8df458424874e9fb70676e237118c. Local draft snapshot SHA-256 of SHA256SUMS (all implementation files except this handoff and the manifest itself) is `e7fb15c0b6c65b5b791167be2b2e6c11d37d0434d8824440eeb25fc713035256`. Knowledge bytes SHA-256 `634d8649979c4009d1039c181d90b6c7de789d78064aae9eb4f855804ce7a6d8`. See SHA256SUMS for individual artifact pins.
+Snapshot SHA-256 of SHA256SUMS is `b8eaf0fc3075e72efd3569b633ce6923cad43115fb8d1b4ee0eb04ea84e2512d`. It covers implementation, registry, projections, logs and decisions excluding this handoff and the manifest itself. Preserve LF and exact binary bytes. The original pre-adoption handoff remains at the adoption commit.
 
-## Status and decisions
+| Artifact | SHA-256 |
+| --- | --- |
+| research/knowledge.json | `425fec7861ba353620e718dd28194a43bb801fcaa20b8fe0358d78e9d8ebd77c` |
+| fixtures/knowledge.json | `634d8649979c4009d1039c181d90b6c7de789d78064aae9eb4f855804ce7a6d8` |
 
-- No prior implementation or adoption found. The first candidate uses the inherited SCIRS evidence baseline. The remote sces-v1.0 tag resolved to ab26f278422772f2d9e5d4dd016407d14372a710 in software-commons/.github. Its validator verified bundle 14da3f31f697ab828d4a4560f060dbe511861020db54bea7bc531e20ea0855ce. Only sces-v1.0.1 was covered by the visible tag ruleset. No domain-specific compatibility decision identified for switching. Confirm protected authorization of the baseline or obtain the applicable governance decision before adoption.
-- The shared protected main revision 2db0a594e7dbc50c62659c9e306e9c2e3c48a0da supplies SCIRS 2.0, the common contract and knowledge validator. Its workflow pins software-commons/commons-engine a86b40ced8a6c064b47033a14bcfcbd16f16a35f (1.1.1), the sole tested reader. Preserve the reader with this snapshot. No earlier edition to migrate.
-- GitHub reported index main unprotected with no required checks. No remote changes made. The manifest, instructions and workflows are proposals. Verify authorized policy pins, protected PR enforcement, successful required checks and independent review before research. Repeat the isolated verifier on any subsequent adoption candidate. The draft CI fixture job cannot replace the protected interpretation caller with a real selection report digest.
-- 6/6 scope rows defined, 0/6 searched or independently reviewed. No claims, sources or research receipts. After adoption execute SCOPE.md under the exact pinned protocol, capture rights and evidence, seek counterexamples and obtain fresh independent review. Replace synthetic demonstrations with a separate source-backed projection and replay the changed-condition test. Keep open research separate from insufficient findings.
-- 3/3 operations exercised on 11 synthetic scenarios, 0/3 independently approved. No active selection. Nine measurement tests deferred in MEASUREMENT.md with the first resumption command. No qualification, integration, tagging or publication.
+Two reports have two separate executions each with direct source receipts and targeted challenges. They support only the paired response description and the qualitative prompt report in [the register](research/README.md). Three research operations and corresponding synthetic cases run offline. See [independent operation review](research/operation-review.md) for exact coverage. No active selection, approved receipt, scoring or publication.
+
+The 186 completed searches yielded 3,071 ranked positions and 2,919 within-area identities. Of those, 2,911 were excluded for the exact frozen questions and eight remain uncertain. The supplemental warning study is outside those counts. PMID 33724198 is excluded for urgent interruption and retained for a distinct permission reaction.
+
+## Outstanding work
+
+1. Resume the 24 outstanding OpenAlex requests when free capacity returns. HTTP 429 blocked the first workload request. Use `python -B tools/discover.py PRIVATE_CACHE --db openalex` with the retained work/cache from the task workspace. Recheck new matches, run tools/pubmed.py and tools/inventory.py against that cache and independently review C5 and C6. Keep changed rankings separate.
+2. Recheck the open procedures against the exact editions in research/decisions.json. Preserve remaining access failures and reassess affected conclusions. No conclusion is authorized from incomplete research.
+3. Keep M1–M9 deferred. Follow [the dependency checklist](MEASUREMENT.md) only in a future authorized phase. Do not promote, integrate a measurement edition or tag the draft.
 
 ## Reproduction
 
-Use sibling directories sces and standard containing the two .github revisions above, plus engine at the reader pin. Local checks were repeated in an isolated CPython 3.12.16 environment with attrs 26.1.0, jsonschema 4.10.3 and pyrsistent 0.20.0. The engine wheel was built from the Git archive with setuptools 80.9.0, wheel 0.45.1 and SOURCE_DATE_EPOCH=1704067200. The archive supplies Windows x64 CPython 3.12 wheels and hash pins for offline domain tests. Follow README.md to set up the environment. For the shared checks use the same interpreter with the separate policy and standard revisions above. From the index checkout run
+Use the [offline guide](README.md) and CPython 3.12.16 with attrs 26.1.0, jsonschema 4.10.3, pyrsistent 0.20.0 and Commons Engine 1.1.1 from a86b40ced8a6c064b47033a14bcfcbd16f16a35f. The wheel uses setuptools 80.9.0, wheel 0.45.1 and SOURCE_DATE_EPOCH=1704067200. The archive includes domain test dependencies for x64 Windows and the engine source. Separate sibling Git exports for shared verification are sces at ab26f278422772f2d9e5d4dd016407d14372a710 and standard at 2db0a594e7dbc50c62659c9e306e9c2e3c48a0da from software-commons/.github.
 
 ```powershell
 python -I -B ../sces/tools/sces/validate.py --policy-only
-python -I -B ../sces/tools/sces/validate.py --repo "$PWD" --repository software-commons/cognition-and-affect-index --base 167e70f31be8df458424874e9fb70676e237118c
+python -I -B ../sces/tools/sces/validate.py --repo "$PWD" --repository software-commons/cognition-and-affect-index --base c2e8eb7e0ab8f8b5c528c093975abbd842eac060
 python -I -B -m unittest discover -s . -v
 python -I -B ../standard/tools/qualification/knowledge.py fixtures fixtures/cases.json --fixture
 ```
 
-Local results were valid registry with no active publication, 10 passing domain tests including two rebuilds and changed evidence, 18 passing conformance cases with published false. Shared checks passed using `python -B -m unittest discover -s tests/sces` from sces (32), the same command for tests/qualification (10) and tests/knowledge (5) from standard, and `python -B -m unittest discover` from engine (18). The shared four-case synthetic measurement example also passed in fixture mode. Remote CI, source inspections and independent review remain unverified. See README.md for offline queries.
+Local checks passed with a valid registry, no active publication, 22 domain tests and 18 shared conformance cases. Both projections rebuilt identically. All eleven README requests ran through the pinned reader. Shared checks on unchanged dependency revisions passed 32 SCES, 10 qualification, five knowledge and 18 engine tests with unittest discovery, plus the four-case reference example.
