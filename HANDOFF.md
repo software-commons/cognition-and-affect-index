@@ -1,5 +1,7 @@
 # Cognition and Affect · development handoff · 2026-12-29
 
+The sibling assignments in the checksum-bound SCOPE.md describe this snapshot only. Consult the [Software Commons knowledge architecture](https://github.com/software-commons/.github/blob/main/docs/KNOWLEDGE_ARCHITECTURE.md) for current ownership.
+
 **Independent work complete — awaiting Measurement Index.**
 
 All six frozen areas passed [independent development review](research/closure-review.md). No independently actionable development gap remains within the authorized scope. The [eight access limitations](research/access-needed.csv) retain their scientific uncertainty, retrieval history and reconsideration triggers. They do not support conclusions about the missing evidence. The [reviewed baseline](https://github.com/software-commons/cognition-and-affect-index/tree/b1345c3ba7874297797ee1db9f4d8d5f06992e6e) preserves the original research and operations. Development closure changes neither projection nor any source, claim, ranking, disposition or control.
