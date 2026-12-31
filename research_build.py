@@ -1,12 +1,14 @@
 """Build the reviewed report separately from the synthetic examples."""
 from pathlib import Path
+import sys
 
 from commons_engine import Engine, VERSION, digest, encode, parse
 
 from build import SCOPE, choose, equal
 
 ROOT = Path(__file__).resolve().parent
-EDITION = "0.2.0-research"
+EDITION = "0.2.1-research"
+SCHEMA_EDITION = RULES_EDITION = "0.2.0-research"
 CLAIM = "warning-label-pairs"
 POLICY = ["scope-policy"]
 
@@ -76,7 +78,7 @@ def project(root=ROOT):
         return parse(paths[f"sces/records/{kind}/{key}--1.json"].read_bytes())
 
     mappings = parse((root / "research/mappings.json").read_bytes())
-    evidence = {"scope-policy": dict(status="policy", revision=EDITION, locator="research_build.py#operations")}
+    evidence = {"scope-policy": dict(status="policy", revision=RULES_EDITION, locator="research_build.py#operations")}
     fields = {}
     records = []
     for key, mapping in sorted(mappings.items()):
@@ -113,8 +115,8 @@ def project(root=ROOT):
                              locator="sces:claim/" + key)
     return dict(contract="software-commons/1.0", dataset="cognition-and-affect-research",
                 source=digest(encode(pins) + encode(mappings) + Path(__file__).read_bytes() + (ROOT / "build.py").read_bytes()),
-                edition=EDITION, schema=dict(id="cognition/reported-task", edition=EDITION, fields=fields),
-                requires=["get", "rule"], rules=dict(edition=EDITION, operations=operations()),
+                edition=EDITION, schema=dict(id="cognition/reported-task", edition=SCHEMA_EDITION, fields=fields),
+                requires=["get", "rule"], rules=dict(edition=RULES_EDITION, operations=operations()),
                 records=records, evidence=evidence,
                 coverage=dict(scope="Adult warning-label task and mobile permission prompt reports, CAI-01",
                               limitations=["No active SCES selection, approval or measurement equivalence",
@@ -133,4 +135,6 @@ def build():
 
 
 if __name__ == "__main__":
+    if len(sys.argv) != 1:
+        sys.exit("research_build.py takes no arguments")
     (ROOT / "research/knowledge.json").write_bytes(build())

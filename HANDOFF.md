@@ -10,9 +10,20 @@ All [M1–M9](MEASUREMENT.md) remain deferred. No polling or automatic restart. 
 
 Protected [adoption PR 1](https://github.com/software-commons/cognition-and-affect-index/pull/1) integrated at c2e8eb7e0ab8f8b5c528c093975abbd842eac060. The tree matched the independently reviewed b65ce547c11526bb3ee411e45a415e8e0c371d52. GitHub Actions push runs 52434441572 and 52434441155 passed. Ruleset 30757578 requires PRs, resolved threads and both checks against the current base, with no bypass. Shared protection of the original evidence tag under 30757536 resolved the adoption issue. See GOVERNANCE.md.
 
-Snapshot SHA-256 of SHA256SUMS is `5245f22e07fa3c2ce127d8b36c8bf1107326ee40cbbe581b99927fc71ef64503`. It covers implementation, registry, projections, logs and decisions excluding this handoff and the manifest itself. Preserve LF and exact binary bytes. The original pre-adoption handoff remains at the adoption commit.
+Snapshot SHA-256 of SHA256SUMS is `3492210500578884bcfa1fd233f6850bdf06cef7e070fdb04810037ad94ba705`. It covers implementation, registry, projections, logs and decisions excluding this handoff and the manifest itself. Preserve LF and exact binary bytes. The original pre-adoption handoff remains at the adoption commit.
 
-| Artifact | SHA-256 |
+## Build argument correction
+
+The two exporters previously ignored unexpected arguments and replaced their respective output files. They now reject extra arguments before reading data or writing output. The new dataset editions are `0.1.1-draft` for fixtures and `0.2.1-research` for reports. Each projection binds exporter bytes. Only the dataset edition and source digest changed. The original schema, rules, facts, selections and operation reviews remain fixed. No authorization carries over. M1–M9 remain deferred.
+
+| Current artifact | SHA-256 |
+| --- | --- |
+| research/knowledge.json | `edef1949916c2953f716359bd9664a2cd9db12c6bf056d1cdc40aefef8628460` |
+| fixtures/knowledge.json | `73887bf9c10eefe97a781600ea4a7ae5b818fa9c57c2b35b5ef8a2184754df69` |
+
+For historical replay check out [the original commit](https://github.com/software-commons/cognition-and-affect-index/tree/f09b94bdd90a6e68a465c8d6160d70a988cf49e3) and use its scripts, inputs and manifest `5245f22e07fa3c2ce127d8b36c8bf1107326ee40cbbe581b99927fc71ef64503`. The following digests and 29-test result below refer to that checkpoint. The additional CLI test checks both exporters.
+
+| Historical artifact | SHA-256 |
 | --- | --- |
 | research/knowledge.json | `a2075270c56a6a4bb406ed79af49275a9339b156613ed1ffa7fbce8eed92b824` |
 | fixtures/knowledge.json | `634d8649979c4009d1039c181d90b6c7de789d78064aae9eb4f855804ce7a6d8` |
