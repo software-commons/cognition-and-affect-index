@@ -38,6 +38,8 @@ Discovery reports exact inputs and outputs. Inspect status, value, explanation, 
 
 ## Construction and history
 
+Run `build.py` and `research_build.py` without arguments. Each exporter replaces its own `knowledge.json`. Both now reject extra arguments before reading inputs or writing a file. The script changes produce new source digests and dataset editions `0.1.1-draft` and `0.2.1-research`. The schema, rules and records are unchanged. See [the handoff](HANDOFF.md) for current digests and the exact earlier checkpoint for replay.
+
 The initial synthetic edition is 0.1.0-draft. The scenario keys are permanent local identifiers. Assign a descriptive key for a new construct or operationalization and never recycle one. Each contrast link identifies another example in the same edition. The synthetic exporter maps each field to a fact with the same name and a revisioned fixture locator. The common schema and rules travel in each knowledge.json. The synthetic source digest binds canonical scenario data, schema and exporter bytes. Keep LF line endings.
 
 The distinct 0.2.0-research edition takes the statement, reported value, scope, conditions, limitations and source from the pinned SCES records. The mapping supplies local terminology and alternatives. Each mapped field links to its policy digest and source claim. The role field distinguishes the supplemental warning demonstration and the adjacent C6 judgment. See the [independent replay](research/replay.md). The research source digest binds the input manifest, mappings and both exporter files. Changes to the registry require reassessment. Retain the selection, receipt and rights distinctions in the original registry when reusing a projection. No reader approval is supplied.
